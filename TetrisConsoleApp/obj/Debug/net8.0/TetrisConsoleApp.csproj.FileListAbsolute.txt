@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\bin\Debug\net8.0\TetrisConsoleApp.exe
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\bin\Debug\net8.0\TetrisConsoleApp.deps.json
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\bin\Debug\net8.0\TetrisConsoleApp.runtimeconfig.json
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\bin\Debug\net8.0\TetrisConsoleApp.dll
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\bin\Debug\net8.0\TetrisConsoleApp.pdb
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\obj\Debug\net8.0\TetrisConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\obj\Debug\net8.0\TetrisConsoleApp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\obj\Debug\net8.0\TetrisConsoleApp.AssemblyInfo.cs
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\obj\Debug\net8.0\TetrisConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\obj\Debug\net8.0\TetrisConsoleApp.dll
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\obj\Debug\net8.0\refint\TetrisConsoleApp.dll
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\obj\Debug\net8.0\TetrisConsoleApp.pdb
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\obj\Debug\net8.0\TetrisConsoleApp.genruntimeconfig.cache
+C:\Users\User\Desktop\TetrProj\TetrisConsoleApp\obj\Debug\net8.0\ref\TetrisConsoleApp.dll
